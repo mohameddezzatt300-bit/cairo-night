@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ليلة في القاهرة</title>
+<meta name="claude:search" content="Arabic browser action game in the style of Vampire Survivors. You run through a Cairo street at night while ghosts, possessed tuktuks and folklore bosses come in waves; weapons such as a flip-flop, lanterns and a street cat attack on their own, and you pick upgrades until dawn. Cartoon night scene with neon shop signs and the Nile. Plays with keyboard or touch.">
+<meta name="description" content="لعبة أكشن في شوارع القاهرة بالليل. معاك شبشب، والعفاريت جاية عليك، والفجر الساعة 5.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#1d1356">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rakkas&family=Lalezar&family=Baloo+Bhaijaan+2:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game" aria-label="ليلة في القاهرة"></canvas>
+<div id="load"><p>بنولّع أنوار الشارع…</p></div>
+
+<div id="hud" hidden>
+  <div class="xp"><i id="xpbar"></i><b id="lvl"></b></div>
+  <div class="row">
+    <div class="slots"><div id="wslots"></div><div id="pslots"></div></div>
+    <div class="clock"><b id="clock">12:00</b><span id="left"></span></div>
+    <div class="nums"><button id="pauseBtn" class="ib" aria-label="وقّف اللعبة"><svg viewBox="0 0 24 24"><path d="M7 4h4v16H7zM14 4h4v16h-4z"/></svg></button><span><b id="kills">0</b> عفريت</span><span class="c"><b id="coins">0</b> جنيه</span></div>
+  </div>
+  <div id="bossbar" hidden><b id="bossname"></b><div><i id="bosshp"></i></div></div>
+</div>
+<div id="banner" aria-live="polite"><b></b><span></span></div>
+<button id="dash" hidden aria-label="نطة"><svg viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 9-12h-6z"/></svg><span>نطة</span></button>
+<div id="joy" hidden><i></i></div>
+
+<section id="menu" class="scr" hidden>
+  <div class="box">
+    <h1>ليلة في القاهرة</h1>
+    <p class="lead">نص الليل، والعفاريت نزلت الشارع. معاك شبشب، والفجر الساعة 5.</p>
+    <div class="acts"><div class="nights" id="nights"></div>
+    <button class="go" id="playBtn">انزل الشارع</button>
+    <div class="two"><button id="shopBtn"><span>الكشك</span><b id="menuCoins"></b></button><button id="bookBtn">العفاريت</button><button id="setBtn">إزاي ألعب</button></div>
+    <p class="best" id="best"></p></div>
+  </div>
+</section>
+
+<section id="panel" class="scr dim" hidden><div class="paper"><header><h2 id="ptitle"></h2><button class="ib x" id="pclose" aria-label="اقفل"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg></button></header><div id="pbody"></div></div></section>
+<section id="level" class="scr dim" hidden><h2 id="lvtitle"></h2><div id="cards"></div><div class="two" id="lvacts"></div></section>
+
+<script src="js/art.js"></script>
+<script src="js/world.js"></script>
+<script src="js/data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

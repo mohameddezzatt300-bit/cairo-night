@@ -1,0 +1,6 @@
+# The save code and the database setup never go to GitHub
+private/
+.env*
+.DS_Store
+node_modules/
+supabase/
